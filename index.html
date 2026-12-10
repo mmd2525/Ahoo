@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>ملکه توت‌فرنگی آهو</title>
+<meta name="claude:search" content="یک صفحه‌ی تعاملی فارسی و صورتی برای آهو با پیشی و توت‌فرنگی. توت‌فرنگی‌ها پیام دارند، سه سؤال بامزه دارد و آخرش تاج‌گذاری ملکه توت‌فرنگی با گواهی است.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;600&display=swap">
+<style>
+/* one pink picnic world, one screen at a time */
+:root{--pink:#ffd3e2;--cream:#fff7f9;--berry:#e0245e;--hot:#ff6b9d;--ink:#5a1734;--leaf:#3d9b5f;color-scheme:light}
+html,body{height:100%}
+body{direction:rtl;margin:0;color:var(--ink);font:17px/2 Vazirmatn,Tahoma,sans-serif;overflow-x:hidden;
+ background:var(--pink) radial-gradient(circle,#fff6 9px,transparent 10px) 0 0/54px 54px;
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{position:relative;z-index:1;min-height:100%;max-width:430px;margin:0 auto;display:flex}
+section{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:1rem;padding-block:1.5rem;animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:scale(.94)}}
+h1,h2{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400;color:var(--berry);margin:0;line-height:1.5;text-wrap:balance}
+h1{font-size:4.2rem;text-shadow:3px 3px 0 #fff}h2{font-size:2rem}
+p{margin:0}
+.card{background:var(--cream);border:3px dashed var(--hot);border-radius:26px;padding:1rem 1.3rem;box-sizing:border-box;width:100%}
+button{font:600 1.05rem Vazirmatn,Tahoma,sans-serif;min-height:52px;padding:.4rem 1.8rem;border-radius:99px;border:3px solid #fff;background:var(--berry);color:#fff;cursor:pointer;box-shadow:0 5px 0 #a8174399;transition:transform .25s}
+button:active{transform:scale(.95)}
+button.soft{background:var(--cream);color:var(--berry);border-color:var(--hot)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.cat{width:170px;max-width:60%;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
+.berries{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
+.berries button{background:none;border:0;box-shadow:none;font-size:3rem;line-height:1.2;padding:0;width:72px;height:72px}
+.berries button.open{transform:scale(1.2) rotate(-12deg)}
+.opts{display:flex;flex-direction:column;gap:.8rem;width:100%}
+.row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;min-height:130px;align-items:center}
+.cert{border-style:double;border-width:8px}
+.fall{position:fixed;top:-40px;z-index:0;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fall{display:none}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="kitty" viewBox="0 0 200 180">
+  <path d="M42 85L38 25L82 52Q100 47 118 52L162 25L158 85Q175 105 165 135Q148 170 100 170Q52 170 35 135Q25 105 42 85Z" fill="#ffe3c2" stroke="#5a1734" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M50 42L51 66L69 54ZM150 42L149 66L131 54Z" fill="#ff9dbd"/>
+  <path d="M66 102q10-12 20 0M114 102q10-12 20 0M88 122q6 9 12 0q6 9 12 0" fill="none" stroke="#5a1734" stroke-width="5" stroke-linecap="round"/>
+  <path d="M95 112h10l-5 6z" fill="#e0245e"/>
+  <ellipse cx="60" cy="122" rx="13" ry="8" fill="#ff9dbd"/><ellipse cx="140" cy="122" rx="13" ry="8" fill="#ff9dbd"/>
+  <path d="M14 105l28 8M14 130l28-4M186 105l-28 8M186 130l-28-4" stroke="#5a1734" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 168c-30-14-34-36-18-40q10-2 18 5q8-7 18-5c16 4 12 26-18 40z" fill="#e0245e"/>
+  <path d="M84 131l9-9 7 8 7-8 9 9-16 7z" fill="#3d9b5f"/>
+  <path d="M91 145h1M108 145h1M100 155h1" stroke="#ffd9a0" stroke-width="4" stroke-linecap="round"/>
+ </symbol>
+</svg>
+
+<main id="app"></main>
+
+<script>
+(function(){
+var app=document.getElementById('app');
+var cat='<svg class="cat" aria-hidden="true" viewBox="0 0 200 180"><use href="#kitty"/></svg>';
+function show(h){app.innerHTML='<section>'+h+'</section>';window.scrollTo(0,0)}
+function $(s){return app.querySelector(s)}
+function drop(n){for(var i=0;i<n;i++){var e=document.createElement('span');e.className='fall';e.setAttribute('aria-hidden','true');e.textContent=['🍓','💗','🍓','🎀','🐾'][i%5];e.style.left=Math.random()*94+'%';e.style.fontSize=18+Math.random()*20+'px';e.style.animationDuration=3+Math.random()*3+'s';e.style.animationDelay=Math.random()*1.5+'s';e.addEventListener('animationend',function(){this.remove()});document.body.appendChild(e)}}
+
+function intro(){
+ show(cat+'<h1>آهو 🎀</h1><p class="card">دیشب گفتی کاش یکی برای تو هم از اینا درست می‌کرد…<br><b>شنیدم!</b></p><button id="go">بازش کن 🍓</button>');
+ $('#go').onclick=function(){drop(18);gifts()};
+}
+function gifts(){
+ var t=['چند وقته دوستیم و خوشحالم که هستی.','تو از اونایی هستی که حال آدمو بهتر می‌کنن.','خنده‌ت یه توت‌فرنگی اضافه داره 🍓','دوستی با تو از اون چیزای شیرینیه که آدم نگهش می‌داره.','و بله، آرزوی دیشبت برآورده شد ✨'];
+ show('<h2>پیشی پستچی برات توت‌فرنگی آورده</h2><p>یکی‌یکی لمسشون کن</p><div class="berries">'+t.map(function(_,i){return '<button aria-label="توت‌فرنگی '+(i+1)+'">🍓</button>'}).join('')+'</div><p class="card" id="msg" aria-live="polite">منتظر اولین توت‌فرنگی…</p><button id="go" hidden>مرحله‌ی بعد 🐾</button>');
+ var seen={},c=0;
+ app.querySelectorAll('.berries button').forEach(function(b,i){b.onclick=function(){$('#msg').textContent=t[i];b.classList.add('open');if(!seen[i]){seen[i]=1;if(++c===t.length)$('#go').hidden=false}}});
+ $('#go').onclick=function(){quiz(0)};
+}
+var qs=[['ملکه توت‌فرنگی کیه؟',['آهو','خود آهو','معلومه که آهو']],['پیشی‌ها از کی دستور می‌گیرن؟',['از آهو','فقط از آهو','از آهو، با کمال میل']],['صورتی به کی بیشتر از همه میاد؟',['آهو','بازم آهو','این سؤال بود؟ آهو']]];
+function quiz(i){
+ show(cat+'<p>سؤال '+(i+1).toLocaleString('fa-IR')+' از ۳</p><h2>'+qs[i][0]+'</h2><div class="opts">'+qs[i][1].map(function(a){return '<button class="soft">'+a+'</button>'}).join('')+'</div>');
+ app.querySelectorAll('.opts button').forEach(function(b){b.onclick=function(){drop(8);i<2?quiz(i+1):ask()}});
+}
+function ask(){
+ show(cat+'<h2>لقب رسمی «ملکه توت‌فرنگی» رو قبول می‌کنی؟</h2><div class="row"><button id="yes">آره 👑</button><button id="no" class="soft">نه</button></div>');
+ var n=0,no=$('#no'),w=['مطمئنی؟','پیشی ناراحت شد','نه نداریم 😼','تاج منتظره!','آره رو بزن دیگه'];
+ no.onclick=function(){if(n>=w.length){no.hidden=true;return}no.textContent=w[n];no.style.transform='translate('+[60,-50,40,-60,0][n]+'px,'+[-30,35,40,-25,0][n]+'px)';n++;$('#yes').style.transform='scale('+(1+n*.08)+')'};
+ $('#yes').onclick=crown;
+}
+function crown(){
+ show('<div style="font-size:3.5rem;margin-bottom:-2rem;position:relative;z-index:2">👑</div>'+cat+'<h2>تاج‌گذاری انجام شد!</h2><div class="card cert"><h2>گواهی رسمی 🍓</h2><p>بدین‌وسیله <b>آهو</b> به مقام<br><b>ملکه توت‌فرنگی</b><br>منصوب می‌شود. اعتبار: همیشه.</p><p>امضا: محمدرضا<br>تأیید: اتحادیه‌ی پیشی‌ها 🐾</p></div><p>از این صفحه اسکرین‌شات بگیر، مدرکته 💗</p><button id="again" class="soft">از اول</button>');
+ drop(60);$('#again').onclick=intro;
+}
+intro();
+})();
+</script>
+</body>
+</html>
